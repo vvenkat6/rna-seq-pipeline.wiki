@@ -10,8 +10,6 @@ Example:
 
 
 ```
-#!bash
-
 ./rnaseq.py -t F -r Sample_files/read1.fastq.gz --kref Sample_files/Sample_ref.fa -o kallTestSingle -l 100 -s 2
 ```
 If you already have a kallisto index, you can use the --kindex option.
@@ -19,8 +17,6 @@ If you already have a kallisto index, you can use the --kindex option.
 Example:
 
 ```
-#!bash
-
 ./rnaseq.py -t F -r Sample_files/read1.fastq.gz --kindex ./rnaseq.py -t F -r Sample_files/read1.fastq.gz --kref Sample_files/Sample_ref.fa -o kallTestSingle -l 100 -s 2 -o kallTestSingle -l 100 -s 2
 ```
 

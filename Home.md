@@ -42,9 +42,9 @@ Optional parameters that the user can input are:
 
 Depending on what kind of reads you want to process, use the following links:
 
-* [Single End Read](https://bitbucket.org/vaishven/rna-seq-pipeline/wiki/Single%20End%20Read)
+* [Single End Read](https://github.com/vvenkat6/rna-seq-pipeline/wiki/Single-End-Read)
 
-* [Paired End Read](https://bitbucket.org/vaishven/rna-seq-pipeline/wiki/Paired%20End%20Read)
+* [Paired End Read](https://github.com/vvenkat6/rna-seq-pipeline/wiki/Paired-End-Read)
 
 ## Post Processing:
 
